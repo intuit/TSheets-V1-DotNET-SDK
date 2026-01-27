@@ -135,6 +135,7 @@ namespace Intuit.TSheets.Model
         /// Empty if the event is unassigned. Changing the assigned user IDs of
         /// an event may result in multiple event modifications.
         /// </remarks>
+        [JsonConverter(typeof(EnumerableToCsvConverter))]
         [JsonProperty("assigned_user_ids")]
         public IList<long> AssignedUserIds { get; set; }
 
